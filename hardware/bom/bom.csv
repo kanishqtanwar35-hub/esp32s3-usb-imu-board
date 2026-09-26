@@ -1,0 +1,25 @@
+Reference,Qty,Value,Package,Part,Notes
+U1,1,ESP32-S3-WROOM-1-N8R2,"Module, 18 x 25.5 mm",Espressif ESP32-S3-WROOM-1-N8R2,"Wi-Fi/BLE MCU, 8 MB flash, 2 MB quad PSRAM"
+U2,1,CH340C,SOP-16,WCH CH340C,"USB FS to UART bridge, internal clock"
+U3,1,AP2112K-3.3,SOT-23-5,Diodes AP2112K-3.3TRG1,"LDO 600 mA, 3.3 V"
+U5,1,ICM-42688-P,LGA-14 2.5 x 3 mm,TDK InvenSense ICM-42688-P,"6-axis IMU, I2C/SPI"
+J1,1,USB-C 16P,SMD + THT shell,HRO TYPE-C-31-M-12,USB 2.0 Type-C receptacle
+F1,1,PTC 500 mA hold,1206,Bourns MF-MSMF050-2 (or equiv.),Resettable fuse on VBUS
+"D3, D4",2,TPD1E10B06,X1SON-2 (0402 size),TI TPD1E10B06DPYR,"ESD TVS, ~10 pF, one per data line"
+"Q1, Q2",2,MMBT3904,SOT-23,onsemi MMBT3904 (or S8050),"NPN, auto-reset"
+"R1, R2",2,5.1k 1%,0402,Generic,"USB-C Rd on CC1, CC2"
+"R3, R4, R6, R11",4,10k 1%,0402,Generic,"Base resistors, EN pull-up, IMU AD0 pull-down"
+R12,1,10k (DNP),0402,Generic,Optional AD0 pull-up for address 0x69
+"R5, R8",2,1k,0402,Generic,LED current limit
+"R9, R10",2,4.7k,0402,Generic,I2C pull-ups
+C1,1,10 uF 16 V X5R,0805,Generic,LDO input bulk
+C3,1,10 uF 10 V X5R,0603,Generic,LDO output
+C6,1,22 uF 10 V X5R,0805,Generic,Module 3V3 bulk
+"C2, C4, C7, C8",4,100 nF X7R,0402,Generic,Decoupling
+C5,1,1 uF X7R,0402,Generic,EN RC delay
+C9,1,2.2 uF X7R,0402,Generic,IMU VDD bulk
+C10,1,10 nF X7R,0402,Generic,IMU VDDIO bypass
+D1,1,LED red,0603,Generic,Power indicator
+D2,1,LED green,0603,Generic,Status (IO2)
+SW1,1,Tactile 4.2 x 3.2,SMD,Alps SKRPACE010 (or equiv.),BOOT / USER button on IO0
+"H1, H2",2,M2 hole,2.2 mm NPTH,,Mounting
