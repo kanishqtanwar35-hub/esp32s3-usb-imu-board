@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "esp32s3_imu")(type "KiCad")(uri "${KIPRJMOD}/esp32s3_imu.kicad_sym")(options "")(descr "Project symbols"))
+)
